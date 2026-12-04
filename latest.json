@@ -2,44 +2,56 @@
   "app": "M.O.S.S.",
   "about": "Read by the M.O.S.S. RPi SD Card Creator (and later the dash) to find the newest signed release.",
   "moss": {
-    "version": "2.5.16",
-    "date": "2026-11-19",
+    "version": "2.5.17",
+    "date": "2026-12-04",
     "zip": {
-      "name": "MOSS-2.5.16.zip",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.16/MOSS-2.5.16.zip",
-      "size": 51114542,
-      "sha256": "437c7678a8d382c71be0c87387ec59b00ba74f8849f34983cf762bd862e3639c"
+      "name": "MOSS-2.5.17.zip",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.17/MOSS-2.5.17.zip",
+      "size": 51568655,
+      "sha256": "2473ae18bbf43ae2faf52a9ce525b9677b71539ab20047377b55e5f7c0b9d3fd"
     },
     "creator_mac": {
-      "name": "MOSS-SD-Card-Creator-2.5.16.zip",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.16/MOSS-SD-Card-Creator-2.5.16.zip",
-      "size": 54735080,
-      "sha256": "a00d2a20d41ecb59e3cf64e299250b428d8687011d6df90d1acd0bc798667328"
+      "name": "MOSS-SD-Card-Creator-2.5.17.zip",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.17/MOSS-SD-Card-Creator-2.5.17.zip",
+      "size": 55549725,
+      "sha256": "c8c5c1a6613671d50f8ae4cbbfeba8e4f312802bc8cd857845c83576abe07be0"
     },
     "creator_mac_dmg": {
-      "name": "MOSS-SD-Card-Creator-2.5.16-for-Mac.dmg",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.16/MOSS-SD-Card-Creator-2.5.16-for-Mac.dmg",
-      "size": 58358931,
-      "sha256": "772a8eb5e108a95f52d39be84eaf089409ef565483dda3dca056f1217489d52a"
+      "name": "MOSS-SD-Card-Creator-2.5.17-for-Mac.dmg",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.17/MOSS-SD-Card-Creator-2.5.17-for-Mac.dmg",
+      "size": 58953692,
+      "sha256": "ba3d1e6cd9939df9666d91060258dc013f133ce5535760a3271cfdade0a347c9"
     },
     "creator_win": {
-      "name": "Install-MOSS-SD-Card-Creator-2.5.16-for-Windows.exe",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.16/Install-MOSS-SD-Card-Creator-2.5.16-for-Windows.exe",
-      "size": 54368384,
-      "sha256": "d705366aef402df994737db4d5517dcc5a2fc2999dc4346ffd591ece2919b569"
+      "name": "Install-MOSS-SD-Card-Creator-2.5.17-for-Windows.exe",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.17/Install-MOSS-SD-Card-Creator-2.5.17-for-Windows.exe",
+      "size": 55183032,
+      "sha256": "cf51c4520469aab7dfd5d0a7878f40bd27522df23e83c220710363fca64d5351"
     },
     "raspios": "2026-10-06-raspios-trixie-arm64-lite.img.xz",
-    "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.16",
+    "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.17",
     "notes": [
-      "The 10.1\" 1280 x 800 screen, full width",
-      "Screen setting on the web page",
-      "Updates bring their system helpers"
+      "The M.O.S.S. screen is the 10.4\" 1024 x 768 (4:3)",
+      "Two guides instead of one",
+      "The LEDs' square pad, in the Board Assembly Guide",
+      "A Pi 5 runs at full power from the buck converter"
     ]
   },
   "versions": [
     {
+      "version": "2.5.17",
+      "date": "2026-12-04",
+      "zip": {
+        "name": "MOSS-2.5.17.zip",
+        "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.17/MOSS-2.5.17.zip",
+        "size": 51568655,
+        "sha256": "2473ae18bbf43ae2faf52a9ce525b9677b71539ab20047377b55e5f7c0b9d3fd"
+      },
+      "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.17"
+    },
+    {
       "version": "2.5.16",
-      "date": "2026-11-19",
+      "date": "2026-11-20",
       "zip": {
         "name": "MOSS-2.5.16.zip",
         "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.16/MOSS-2.5.16.zip",
@@ -58,17 +70,6 @@
         "sha256": "c36bc1776f9075ec154853e47680a96178cfc1ace101d08206adfb1c737fd5cc"
       },
       "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.15"
-    },
-    {
-      "version": "2.5.14",
-      "date": "2026-11-12",
-      "zip": {
-        "name": "MOSS-2.5.14.zip",
-        "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.14/MOSS-2.5.14.zip",
-        "size": 68281106,
-        "sha256": "7977642288060d9af2a4cc3386460b030ea212f6a984769283178e46df99620c"
-      },
-      "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.14"
     }
   ]
 }
