@@ -2,43 +2,50 @@
   "app": "M.O.S.S.",
   "about": "Read by the M.O.S.S. RPi SD Card Creator (and later the dash) to find the newest signed release.",
   "moss": {
-    "version": "2.5.28",
-    "date": "2026-12-06",
+    "version": "2.5.29",
+    "date": "2026-12-19",
     "zip": {
-      "name": "MOSS-2.5.28.zip",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.28/MOSS-2.5.28.zip",
-      "size": 51766749,
-      "sha256": "c31b2fa38dd4d38ce5a6a34127f92e5d3a6936adfb617fd84bd16bd4968a588b"
+      "name": "MOSS-2.5.29.zip",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.29/MOSS-2.5.29.zip",
+      "size": 51770615,
+      "sha256": "1088bc5b1e6608b5b2a34f84702c629679aa1a06ea0ab590f7be19586af8c3e5"
     },
     "creator_mac": {
-      "name": "MOSS-SD-Card-Creator-2.5.28.zip",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.28/MOSS-SD-Card-Creator-2.5.28.zip",
-      "size": 55769619,
-      "sha256": "8ff5ba0c8bca57c44d230ec331284975c9dc8fdc8f8c61c3606144765c5e599c"
+      "name": "MOSS-SD-Card-Creator-2.5.29.zip",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.29/MOSS-SD-Card-Creator-2.5.29.zip",
+      "size": 55773487,
+      "sha256": "0d7491e6a64293573320aad9a1780024cfa5e87becdc23462bfab2adc776853b"
     },
     "creator_mac_dmg": {
-      "name": "MOSS-SD-Card-Creator-2.5.28-for-Mac.dmg",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.28/MOSS-SD-Card-Creator-2.5.28-for-Mac.dmg",
-      "size": 59444831,
-      "sha256": "f87d829acd4a1297087b7dd95875b58bc0a4e7e146c42569390c93cb45540218"
+      "name": "MOSS-SD-Card-Creator-2.5.29-for-Mac.dmg",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.29/MOSS-SD-Card-Creator-2.5.29-for-Mac.dmg",
+      "size": 59452182,
+      "sha256": "a7bb871075b81e9200cf838b4a8119cfb4961eee16aff2dd3cad8116f0ed692a"
     },
     "creator_win": {
-      "name": "Install-MOSS-SD-Card-Creator-2.5.28-for-Windows.exe",
-      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.28/Install-MOSS-SD-Card-Creator-2.5.28-for-Windows.exe",
-      "size": 55388628,
-      "sha256": "f30a61deefbfebbcbde2587906d6d8c3cded5b402a1c49b5508e8a8e8391c854"
+      "name": "Install-MOSS-SD-Card-Creator-2.5.29-for-Windows.exe",
+      "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.29/Install-MOSS-SD-Card-Creator-2.5.29-for-Windows.exe",
+      "size": 55392491,
+      "sha256": "aaaa82f330be2f912a20db7c72f8eba94e76c2a17ad167c910876719f8bd928c"
     },
     "raspios": "2026-10-06-raspios-trixie-arm64-lite.img.xz",
-    "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.28",
+    "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.29",
     "notes": [
-      "Fuel sweep, step by step for your sender",
-      "Fuel EMPTY / HALF / FULL buttons keep the table in order",
-      "Fuel gauge steadier",
-      "SD Card Creator, no download during the checks",
-      "SD Card Creator on Windows, clean page changes"
+      "CLOCK BATTERY on the service list"
     ]
   },
   "versions": [
+    {
+      "version": "2.5.29",
+      "date": "2026-12-19",
+      "zip": {
+        "name": "MOSS-2.5.29.zip",
+        "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.29/MOSS-2.5.29.zip",
+        "size": 51770615,
+        "sha256": "1088bc5b1e6608b5b2a34f84702c629679aa1a06ea0ab590f7be19586af8c3e5"
+      },
+      "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.29"
+    },
     {
       "version": "2.5.28",
       "date": "2026-12-06",
@@ -60,17 +67,6 @@
         "sha256": "4006dd9040d95fcd996b908c445da1d243a174fb23a9e9e023c2afc91e57dfd9"
       },
       "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.27"
-    },
-    {
-      "version": "2.5.26",
-      "date": "2026-12-06",
-      "zip": {
-        "name": "MOSS-2.5.26.zip",
-        "url": "https://github.com/projectmoonpi/moss-releases/releases/download/v2.5.26/MOSS-2.5.26.zip",
-        "size": 51759776,
-        "sha256": "d995226b07f09cb181325facb3d56f850cbd18b63f6208f90955cb1f7cfa64be"
-      },
-      "page": "https://github.com/projectmoonpi/moss-releases/releases/tag/v2.5.26"
     }
   ]
 }
